@@ -15,6 +15,6 @@ dependencies:
   - ouitoulia:prosopon
 
 # Information added by GitHub Action packaging script on 2026-11-28
-version: '2.13.0'
+version: '2.14.0'
 project: 'Prosis'
-datestamp: 1795878412
+datestamp: 1795879793
