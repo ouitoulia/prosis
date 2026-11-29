@@ -230,23 +230,6 @@ display:
             remember_roles:
               anonymous: anonymous
               authenticated: authenticated
-              ex_amministrativo: '0'
-              ex_collaboratore: '0'
-              ex_dirigente: '0'
-              ex_docente: '0'
-              ex_dsga: '0'
-              ex_tecnico: '0'
-              personale_docente: '0'
-              personale_non_docente: '0'
-              collaboratore: '0'
-              direttore_amministrativo_dsga_: '0'
-              personale_amministrativo: '0'
-              personale_tecnico: '0'
-              amministrazione_sito: '0'
-              amministratore: '0'
-              capo_redattore: '0'
-              redattore: '0'
-              dirigente_scolastico: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -293,23 +276,6 @@ display:
             remember_roles:
               anonymous: anonymous
               authenticated: authenticated
-              ex_amministrativo: '0'
-              ex_collaboratore: '0'
-              ex_dirigente: '0'
-              ex_docente: '0'
-              ex_dsga: '0'
-              ex_tecnico: '0'
-              personale_docente: '0'
-              personale_non_docente: '0'
-              collaboratore: '0'
-              direttore_amministrativo_dsga_: '0'
-              personale_amministrativo: '0'
-              personale_tecnico: '0'
-              amministrazione_sito: '0'
-              amministratore: '0'
-              capo_redattore: '0'
-              redattore: '0'
-              dirigente_scolastico: '0'
             reduce: false
           is_grouped: false
           group_info:

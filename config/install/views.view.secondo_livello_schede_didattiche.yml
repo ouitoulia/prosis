@@ -5,6 +5,11 @@ dependencies:
     - core.entity_view_mode.node.card_scuola_big_image
     - node.type.scheda_didattica
     - taxonomy.vocabulary.indirizzi_di_studio
+  content:
+    - 'taxonomy_term:indirizzi_di_studio:626d1ad1-1477-453e-a100-02150cc7eb09'
+    - 'taxonomy_term:indirizzi_di_studio:b54b101a-2c13-4727-8d5f-60a65c4bb7e5'
+    - 'taxonomy_term:indirizzi_di_studio:f1835c36-a740-4904-a0af-a7a74559fcf5'
+    - 'taxonomy_term:indirizzi_di_studio:fc1802d9-9906-4516-849c-a23580566e39'
   module:
     - better_exposed_filters
     - node
@@ -77,6 +82,7 @@ display:
         type: mini
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 6
           total_pages: null
           id: 0
@@ -91,7 +97,6 @@ display:
             items_per_page_options_all_label: '- Tutto -'
             offset: false
             offset_label: Scostamento
-          pagination_heading_level: h4
       exposed_form:
         type: bef
         options:
@@ -109,13 +114,13 @@ display:
               autosubmit: true
               autosubmit_exclude_textfield: false
               autosubmit_textfield_delay: 500
+              autosubmit_textfield_minimum_length: 3
               autosubmit_hide: true
               input_required: false
               allow_secondary: false
               secondary_label: 'Opzioni avanzate'
               secondary_open: false
               reset_button_always_show: false
-              autosubmit_textfield_minimum_length: 3
             filter:
               field_grado_di_istruzione_target_id:
                 plugin_id: bef
@@ -220,23 +225,6 @@ display:
             remember_roles:
               anonymous: anonymous
               authenticated: authenticated
-              ex_amministrativo: '0'
-              ex_collaboratore: '0'
-              ex_dirigente: '0'
-              ex_docente: '0'
-              ex_dsga: '0'
-              ex_tecnico: '0'
-              personale_docente: '0'
-              personale_non_docente: '0'
-              collaboratore: '0'
-              direttore_amministrativo_dsga_: '0'
-              personale_amministrativo: '0'
-              personale_tecnico: '0'
-              amministrazione_sito: '0'
-              amministratore: '0'
-              capo_redattore: '0'
-              redattore: '0'
-              dirigente_scolastico: '0'
             reduce: true
           is_grouped: false
           group_info:

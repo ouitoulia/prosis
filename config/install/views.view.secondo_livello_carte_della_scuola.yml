@@ -579,13 +579,13 @@ display:
               autosubmit: true
               autosubmit_exclude_textfield: false
               autosubmit_textfield_delay: 500
+              autosubmit_textfield_minimum_length: 3
               autosubmit_hide: true
               input_required: false
               allow_secondary: false
               secondary_label: 'Opzioni avanzate'
               secondary_open: false
               reset_button_always_show: false
-              autosubmit_textfield_minimum_length: 3
             filter:
               field_tipologia_documento_target_id_1:
                 plugin_id: bef
@@ -668,23 +668,6 @@ display:
             remember_roles:
               authenticated: authenticated
               anonymous: anonymous
-              ex_amministrativo: '0'
-              ex_collaboratore: '0'
-              ex_dirigente: '0'
-              ex_docente: '0'
-              ex_dsga: '0'
-              ex_tecnico: '0'
-              personale_docente: '0'
-              personale_non_docente: '0'
-              collaboratore: '0'
-              direttore_amministrativo_dsga_: '0'
-              personale_amministrativo: '0'
-              personale_tecnico: '0'
-              amministrazione_sito: '0'
-              amministratore: '0'
-              capo_redattore: '0'
-              redattore: '0'
-              dirigente_scolastico: '0'
             reduce: true
           is_grouped: false
           group_info:
@@ -826,24 +809,6 @@ display:
             multiple: true
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              ex_amministrativo: '0'
-              ex_collaboratore: '0'
-              ex_dirigente: '0'
-              ex_docente: '0'
-              ex_dsga: '0'
-              ex_tecnico: '0'
-              personale_docente: '0'
-              personale_non_docente: '0'
-              collaboratore: '0'
-              direttore_amministrativo_dsga_: '0'
-              personale_amministrativo: '0'
-              personale_tecnico: '0'
-              amministrazione_sito: '0'
-              amministratore: '0'
-              capo_redattore: '0'
-              redattore: '0'
-              dirigente_scolastico: '0'
             reduce: true
           is_grouped: false
           group_info:

@@ -80,6 +80,7 @@ display:
         type: full
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 6
           total_pages: null
           id: 0
@@ -97,7 +98,6 @@ display:
             offset: false
             offset_label: Scostamento
           quantity: 4
-          pagination_heading_level: h4
       exposed_form:
         type: bef
         options:
@@ -115,13 +115,13 @@ display:
               autosubmit: true
               autosubmit_exclude_textfield: false
               autosubmit_textfield_delay: 500
+              autosubmit_textfield_minimum_length: 3
               autosubmit_hide: true
               input_required: false
               allow_secondary: false
               secondary_label: 'Opzioni avanzate'
               secondary_open: false
               reset_button_always_show: false
-              autosubmit_textfield_minimum_length: 3
             filter:
               field_tipologia_servizio_target_id:
                 plugin_id: bef
@@ -210,24 +210,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              ex_amministrativo: '0'
-              ex_collaboratore: '0'
-              ex_dirigente: '0'
-              ex_docente: '0'
-              ex_dsga: '0'
-              ex_tecnico: '0'
-              personale_docente: '0'
-              personale_non_docente: '0'
-              collaboratore: '0'
-              direttore_amministrativo_dsga_: '0'
-              personale_amministrativo: '0'
-              personale_tecnico: '0'
-              amministrazione_sito: '0'
-              amministratore: '0'
-              capo_redattore: '0'
-              redattore: '0'
-              dirigente_scolastico: '0'
             reduce: true
           is_grouped: false
           group_info:
@@ -350,24 +332,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              ex_amministrativo: '0'
-              ex_collaboratore: '0'
-              ex_dirigente: '0'
-              ex_docente: '0'
-              ex_dsga: '0'
-              ex_tecnico: '0'
-              personale_docente: '0'
-              personale_non_docente: '0'
-              collaboratore: '0'
-              direttore_amministrativo_dsga_: '0'
-              personale_amministrativo: '0'
-              personale_tecnico: '0'
-              amministrazione_sito: '0'
-              amministratore: '0'
-              capo_redattore: '0'
-              redattore: '0'
-              dirigente_scolastico: '0'
             reduce: true
           is_grouped: false
           group_info:
@@ -429,13 +393,13 @@ display:
               autosubmit: true
               autosubmit_exclude_textfield: false
               autosubmit_textfield_delay: 500
+              autosubmit_textfield_minimum_length: 3
               autosubmit_hide: true
               input_required: false
               allow_secondary: false
               secondary_label: 'Opzioni avanzate'
               secondary_open: false
               reset_button_always_show: false
-              autosubmit_textfield_minimum_length: 3
             filter:
               field_tipologia_servizio_target_id:
                 plugin_id: bef
@@ -498,24 +462,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              ex_amministrativo: '0'
-              ex_collaboratore: '0'
-              ex_dirigente: '0'
-              ex_docente: '0'
-              ex_dsga: '0'
-              ex_tecnico: '0'
-              personale_docente: '0'
-              personale_non_docente: '0'
-              collaboratore: '0'
-              direttore_amministrativo_dsga_: '0'
-              personale_amministrativo: '0'
-              personale_tecnico: '0'
-              amministrazione_sito: '0'
-              amministratore: '0'
-              capo_redattore: '0'
-              redattore: '0'
-              dirigente_scolastico: '0'
             reduce: false
           is_grouped: false
           group_info:
