@@ -18,7 +18,7 @@
   "minimum-stability": "dev",
   "prefer-stable": true,
   "require": {
-    "drupal/better_exposed_filters": "^6 || ^7",
+    "drupal/better_exposed_filters": "^8.0",
     "drupal/empty_front_page": "^1.2",
     "drupal/core-recommended": "^11",
     "drupal/leaflet": "^10.4",

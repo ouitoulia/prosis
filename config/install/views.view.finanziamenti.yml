@@ -116,6 +116,9 @@ display:
               secondary_label: 'Opzioni avanzate'
               secondary_open: false
               reset_button_always_show: false
+              preserve_url_params: false
+              preserve_url_params_list: ''
+              custom_css_class: ''
             sort:
               plugin_id: default
               advanced:
@@ -123,8 +126,10 @@ display:
                 combine_rewrite: ''
                 reset: false
                 reset_label: ''
+                no_reset: false
                 collapsible: false
                 collapsible_label: 'Sort options'
+                hide_label: false
                 is_secondary: false
             filter:
               field_tipologia_finanziamento_target_id:
@@ -135,6 +140,7 @@ display:
                     filter_rewrite_values: ''
                   collapsible: false
                   is_secondary: false
+                  no_reset: false
                   hide_label: false
                 select_all_none: false
                 select_all_none_nested: false

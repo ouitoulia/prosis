@@ -121,6 +121,9 @@ display:
               secondary_label: 'Opzioni avanzate'
               secondary_open: false
               reset_button_always_show: false
+              preserve_url_params: false
+              preserve_url_params_list: ''
+              custom_css_class: ''
             filter:
               field_grado_di_istruzione_target_id:
                 plugin_id: bef
@@ -130,6 +133,7 @@ display:
                     filter_rewrite_values: ''
                   collapsible: false
                   is_secondary: false
+                  no_reset: false
                   hide_label: false
                 select_all_none: false
                 select_all_none_nested: false
