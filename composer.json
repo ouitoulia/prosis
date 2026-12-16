@@ -20,7 +20,7 @@
   "require": {
     "drupal/better_exposed_filters": "^8.0",
     "drupal/empty_front_page": "^1.2",
-    "drupal/core-recommended": "^11",
+    "drupal/core-recommended": "^11.5",
     "drupal/leaflet": "^10.4",
     "drupal/menu_block": "^1.14",
     "ouitoulia/prosopon": "^5",

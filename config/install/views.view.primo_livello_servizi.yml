@@ -145,6 +145,7 @@ display:
         type: mini
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 24
           total_pages: null
           id: 0
@@ -159,7 +160,6 @@ display:
             items_per_page_options_all_label: '- Tutto -'
             offset: false
             offset_label: Scostamento
-          pagination_heading_level: h4
       exposed_form:
         type: basic
         options:
@@ -460,6 +460,7 @@ display:
         type: full
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 12
           total_pages: null
           id: 0
@@ -477,7 +478,6 @@ display:
             offset: false
             offset_label: Scostamento
           quantity: 4
-          pagination_heading_level: h4
       filters:
         status:
           id: status
@@ -738,6 +738,7 @@ display:
         type: full
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 3
           total_pages: null
           id: 0
@@ -755,7 +756,6 @@ display:
             offset: false
             offset_label: Scostamento
           quantity: 4
-          pagination_heading_level: h4
       defaults:
         pager: false
         use_more: true
@@ -916,6 +916,7 @@ display:
         type: full
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 24
           total_pages: null
           id: 0
@@ -933,7 +934,6 @@ display:
             offset: false
             offset_label: Scostamento
           quantity: 4
-          pagination_heading_level: h4
       sorts:
         field_struttura_didattica_target_id:
           id: field_struttura_didattica_target_id
@@ -1085,6 +1085,7 @@ display:
         type: full
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 3
           total_pages: null
           id: 0
@@ -1102,7 +1103,6 @@ display:
             offset: false
             offset_label: Scostamento
           quantity: 4
-          pagination_heading_level: h4
       filters:
         status:
           id: status

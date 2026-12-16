@@ -146,6 +146,7 @@ display:
         type: mini
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 2
           total_pages: null
           id: 0
@@ -160,7 +161,6 @@ display:
             items_per_page_options_all_label: '- Tutto -'
             offset: false
             offset_label: Scostamento
-          pagination_heading_level: h4
       exposed_form:
         type: basic
         options:
@@ -302,8 +302,8 @@ display:
             options: '{"permanent":false,"direction":"auto","sticky":true}'
           leaflet_popup:
             value: '#rendered_entity'
-            options: '{"maxWidth":"300","minWidth":"50","autoPan":true}'
             view_mode: teaser
+            options: '{"maxWidth":"300","minWidth":"50","autoPan":true}'
           leaflet_map: 'OSM Mapnik'
           height: '72'
           height_unit: vh
@@ -359,10 +359,10 @@ display:
             control: false
             options: '{"position":"topleft","pseudoFullscreen":false}'
           path: '{"color":"#d1344c","opacity":"1.0","stroke":true,"weight":3,"fill":"depends","fillColor":"*","fillOpacity":"0.2","radius":"6"}'
-          map_lazy_load:
-            lazy_load: true
           feature_properties:
             values: ''
+          map_lazy_load:
+            lazy_load: true
       row:
         type: 'entity:node'
         options:
@@ -578,6 +578,7 @@ display:
         type: full
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 24
           total_pages: null
           id: 0
@@ -595,7 +596,6 @@ display:
             offset: false
             offset_label: Scostamento
           quantity: 4
-          pagination_heading_level: h4
       filters:
         status:
           id: status

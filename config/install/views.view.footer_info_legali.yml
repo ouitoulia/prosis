@@ -213,8 +213,8 @@ display:
           type: email_spamspan
           settings:
             spamspan_at: ' [una chiocciola] '
-            spamspan_use_graphic: 0
-            spamspan_dot_enable: 0
+            spamspan_use_graphic: false
+            spamspan_dot_enable: false
             spamspan_dot: ' [un punto] '
             use_form:
               spamspan_use_form: 0
@@ -284,8 +284,8 @@ display:
           type: email_spamspan
           settings:
             spamspan_at: ' [la chiocciola] '
-            spamspan_use_graphic: 0
-            spamspan_dot_enable: 0
+            spamspan_use_graphic: false
+            spamspan_dot_enable: false
             spamspan_dot: ' [punto] '
             use_form:
               spamspan_use_form: 0
