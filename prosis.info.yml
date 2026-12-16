@@ -14,7 +14,7 @@ dependencies:
   - ouitoulia:themethla
   - ouitoulia:prosopon
 
-# Information added by GitHub Action packaging script on 2026-12-15
-version: '3.1.0'
+# Information added by GitHub Action packaging script on 2026-12-16
+version: '3.2.0'
 project: 'Prosis'
-datestamp: 1797351657
+datestamp: 1797417036
